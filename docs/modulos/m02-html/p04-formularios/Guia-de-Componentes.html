@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8">
+			<meta name="viewport" content="width=device-width, initial-scale=1">
+
+				<meta name="description"
+					  content="Guía de componentes HTML de la Clínica Veterinaria ConSentidos.">
+
+					<meta name="author" content="David Carrion">
+
+						<title>Guía de componentes | ConSentidos</title>
+
+						<link rel="icon"
+							  href="assets/img/logo-consentidos.svg"
+							  type="image/svg+xml">
+
+							<link rel="stylesheet" href="assets/css/consentidos.css">
+
+								<script src="assets/js/componentes.js" defer=""></script>
+							</head>
+
+	<body>
+
+		<header>
+			<hgroup>
+				<h1>Guía de componentes</h1>
+				<p>Clínica Veterinaria ConSentidos</p>
+			</hgroup>
+		</header>
+
+		<nav aria-label="Navegación del sitio">
+			<h2>El sitio</h2>
+
+			<ul>
+				<li>
+					<a href="index.html">Inicio</a>
+				</li>
+				<li>
+					<a href="servicios.html">Servicios</a>
+				</li>
+				<li>
+					<a href="componentes.html">Guía de componentes</a>
+				</li>
+				<li>
+					<a href="paginas/test.html">Página de prueba</a>
+				</li>
+				<li>
+					<a href="cita.html">Solicitar cita</a>
+				</li>
+			</ul>
+
+			<h2>Índice de componentes</h2>
+
+			<ul>
+				<li>
+					<a href="#texto">Texto</a>
+					<ul>
+						<li>
+							<a href="#encabezados">Encabezados</a>
+						</li>
+						<li>
+							<a href="#parrafo">Párrafos</a>
+						</li>
+						<li>
+							<a href="#enfasis">Énfasis</a>
+						</li>
+						<li>
+							<a href="#codigo">Código</a>
+						</li>
+						<li>
+							<a href="#fecha">Fecha y hora</a>
+						</li>
+					</ul>
+				</li>
+
+				<li>
+					<a href="#listas">Listas</a>
+					<ul>
+						<li>
+							<a href="#ordenada">Lista ordenada</a>
+						</li>
+						<li>
+							<a href="#desordenada">Lista no ordenada</a>
+						</li>
+						<li>
+							<a href="#descripcion">Lista de descripción</a>
+						</li>
+					</ul>
+				</li>
+
+				<li>
+					<a href="#enlaces">Enlaces</a>
+					<ul>
+						<li>
+							<a href="#interno">Otra página</a>
+						</li>
+						<li>
+							<a href="#externo">Sitio externo</a>
+						</li>
+						<li>
+							<a href="#descarga">Descarga</a>
+						</li>
+						<li>
+							<a href="#contacto">Correo y teléfono</a>
+						</li>
+					</ul>
+				</li>
+
+				<li>
+					<a href="#multimedia">Imágenes y multimedia</a>
+					<ul>
+						<li>
+							<a href="#imagen">Imagen</a>
+						</li>
+						<li>
+							<a href="#audio">Audio</a>
+						</li>
+						<li>
+							<a href="#video">Video</a>
+						</li>
+						<li>
+							<a href="#iframe">Contenido incrustado</a>
+						</li>
+						<li>
+							<a href="#pdf">Documento PDF</a>
+						</li>
+					</ul>
+				</li>
+
+				<li>
+					<a href="#interactivos">Elementos interactivos</a>
+					<ul>
+						<li>
+							<a href="#detalles">Preguntas frecuentes</a>
+						</li>
+						<li>
+							<a href="#medidor">Medidor</a>
+						</li>
+						<li>
+							<a href="#progreso">Progreso</a>
+						</li>
+						<li>
+							<a href="#botones">Botones</a>
+						</li>
+					</ul>
+				</li>
+			</ul>
+		</nav>
+
+		<main id="contenido">
+
+			<p>
+				Esta página reúne los elementos HTML que usa el sitio.
+				De cada uno se muestra cómo se ve, su código y,
+				cuando hace falta, una nota.
+			</p>
+
+
+			<section id="texto">
+				<h2>Texto</h2>
+
+				<article id="encabezados">
+					<h3>Encabezados h1 a h6</h3>
+
+					<p>
+						Los encabezados organizan el contenido
+						jerárquicamente.
+					</p>
+
+					<div class="demo">
+						<h4>Encabezado nivel 4</h4>
+						<h5>Encabezado nivel 5</h5>
+						<h6>Encabezado nivel 6</h6>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;h4&amp;gt;Encabezado nivel 4&amp;lt;/h4&amp;gt;
+							&amp;lt;h5&amp;gt;Encabezado nivel 5&amp;lt;/h5&amp;gt;
+							&amp;lt;h6&amp;gt;Encabezado nivel 6&amp;lt;/h6&amp;gt;
+						</code>
+					</pre>
+				</article>
+
+				<article id="parrafo">
+					<h3>Párrafo y salto de línea</h3>
+
+					<p>
+						El párrafo organiza las ideas.
+						El salto de línea se utiliza cuando
+						el contenido necesita una separación.
+					</p>
+
+					<div class="demo">
+						<p>
+							Atendemos perros, gatos y animales pequeños.
+						</p>
+
+						<p>
+							Clínica Veterinaria ConSentidos<br>
+								Avenida Central, Santiago de Veraguas<br>
+                        Panamá
+                    </p>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;p&amp;gt;Atendemos perros, gatos y animales pequeños.&amp;lt;/p&amp;gt;
+
+							&amp;lt;p&amp;gt;
+							Clínica Veterinaria ConSentidos&amp;lt;br&amp;gt;
+							Avenida Central, Santiago de Veraguas&amp;lt;br&amp;gt;
+							Panamá
+							&amp;lt;/p&amp;gt;
+						</code>
+					</pre>
+				</article>
+
+				<article id="enfasis">
+					<h3>Énfasis strong, em y mark</h3>
+
+					<p>
+						Cada elemento comunica un significado distinto,
+						no solo un aspecto visual.
+					</p>
+
+					<div class="demo">
+						<p>
+							La vacuna antirrábica es
+							<strong>obligatoria</strong> cada año.
+						</p>
+
+						<p>
+							Tu mascota <em>sí</em> necesita agua fresca,
+							aunque no la pida.
+						</p>
+
+						<p>
+							Recuerda traer el
+							<mark>carné de vacunación</mark>.
+						</p>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;p&amp;gt;
+							La vacuna antirrábica es
+							&amp;lt;strong&amp;gt;obligatoria&amp;lt;/strong&amp;gt; cada año.
+							&amp;lt;/p&amp;gt;
+
+							&amp;lt;p&amp;gt;
+							Tu mascota &amp;lt;em&amp;gt;sí&amp;lt;/em&amp;gt; necesita agua.
+							&amp;lt;/p&amp;gt;
+
+							&amp;lt;p&amp;gt;
+							Trae el &amp;lt;mark&amp;gt;carné&amp;lt;/mark&amp;gt;.
+							&amp;lt;/p&amp;gt;
+						</code>
+					</pre>
+				</article>
+
+				<article id="codigo">
+					<h3>Código pre y code</h3>
+
+					<p>
+						Permiten mostrar fragmentos de código
+						y conservar espacios.
+					</p>
+
+					<div class="demo">
+						<p>
+							Utilizamos
+							<code>HTML</code>
+							para estructurar páginas.
+						</p>
+
+						<pre>
+							<code>
+								function saludar() {
+								console.log("Hola");
+								}
+							</code>
+						</pre>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;code&amp;gt;HTML&amp;lt;/code&amp;gt;
+
+							&amp;lt;pre&amp;gt;
+							function saludar() {
+							console.log("Hola");
+							}
+							&amp;lt;/pre&amp;gt;
+						</code>
+					</pre>
+				</article>
+
+				<article id="fecha">
+					<h3>Fecha y hora time</h3>
+
+					<p>
+						El elemento time permite representar
+						fechas legibles por personas y máquinas.
+					</p>
+
+					<div class="demo">
+						<p>
+							Jornada de vacunación:
+							<time datetime="2026-11-25">
+								25 de noviembre de 2026
+							</time>
+						</p>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;time datetime="2026-11-25"&amp;gt;
+							25 de noviembre de 2026
+							&amp;lt;/time&amp;gt;
+						</code>
+					</pre>
+				</article>
+			</section>
+
+		
+
+			<section id="listas">
+				<h2>Listas</h2>
+
+				<article id="ordenada">
+					<h3>Lista ordenada ol</h3>
+
+					<p>
+						Se utiliza cuando los elementos tienen
+						un orden específico.
+					</p>
+
+					<div class="demo">
+						<ol>
+							<li>Registro en recepción.</li>
+							<li>Revisión de la mascota.</li>
+							<li>Consulta veterinaria.</li>
+							<li>Indicaciones y próxima cita.</li>
+						</ol>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;ol&amp;gt;
+							&amp;lt;li&amp;gt;Registro en recepción.&amp;lt;/li&amp;gt;
+							&amp;lt;li&amp;gt;Revisión de la mascota.&amp;lt;/li&amp;gt;
+							&amp;lt;li&amp;gt;Consulta veterinaria.&amp;lt;/li&amp;gt;
+							&amp;lt;li&amp;gt;Indicaciones y próxima cita.&amp;lt;/li&amp;gt;
+							&amp;lt;/ol&amp;gt;
+						</code>
+					</pre>
+				</article>
+
+				<article id="desordenada">
+					<h3>Lista no ordenada ul</h3>
+
+					<p>
+						Se utiliza cuando el orden de los elementos
+						no es importante.
+					</p>
+
+					<div class="demo">
+						<ul>
+							<li>Vacunación.</li>
+							<li>Consulta general.</li>
+							<li>Desparasitación.</li>
+						</ul>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;ul&amp;gt;
+							&amp;lt;li&amp;gt;Vacunación.&amp;lt;/li&amp;gt;
+							&amp;lt;li&amp;gt;Consulta general.&amp;lt;/li&amp;gt;
+							&amp;lt;li&amp;gt;Desparasitación.&amp;lt;/li&amp;gt;
+							&amp;lt;/ul&amp;gt;
+						</code>
+					</pre>
+				</article>
+
+				<article id="descripcion">
+					<h3>Lista de descripción dl</h3>
+
+					<p>
+						Se utiliza para términos y sus definiciones.
+					</p>
+
+					<div class="demo">
+						<dl>
+							<dt>Microchip</dt>
+							<dd>Identificación electrónica de la mascota.</dd>
+
+							<dt>Triaje</dt>
+							<dd>Revisión inicial de la mascota.</dd>
+						</dl>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;dl&amp;gt;
+							&amp;lt;dt&amp;gt;Microchip&amp;lt;/dt&amp;gt;
+							&amp;lt;dd&amp;gt;Identificación electrónica.&amp;lt;/dd&amp;gt;
+
+							&amp;lt;dt&amp;gt;Triaje&amp;lt;/dt&amp;gt;
+							&amp;lt;dd&amp;gt;Revisión inicial.&amp;lt;/dd&amp;gt;
+							&amp;lt;/dl&amp;gt;
+						</code>
+					</pre>
+				</article>
+			</section>
+
+	
+
+			<section id="enlaces">
+				<h2>Enlaces</h2>
+
+				<article id="interno">
+					<h3>Otra página del sitio</h3>
+
+					<p>
+						Permite navegar a otra página de nuestro sitio.
+					</p>
+
+					<div class="demo">
+						<a href="servicios.html">
+							Ver nuestros servicios
+						</a>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;a href="servicios.html"&amp;gt;
+							Ver nuestros servicios
+							&amp;lt;/a&amp;gt;
+						</code>
+					</pre>
+				</article>
+
+				<article id="externo">
+					<h3>Sitio de terceros</h3>
+
+					<p>
+						Permite acceder a sitios externos.
+					</p>
+
+					<div class="demo">
+						<a href="https://www.mida.gob.pa"
+						   target="_blank"
+						   rel="noopener noreferrer">
+							Ministerio de Desarrollo Agropecuario
+							(se abre en otra pestaña)
+						</a>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;a href="https://www.mida.gob.pa"
+							target="_blank"
+							rel="noopener noreferrer"&amp;gt;
+							Ministerio de Desarrollo Agropecuario
+							&amp;lt;/a&amp;gt;
+						</code>
+					</pre>
+				</article>
+
+				<article id="descarga">
+					<h3>Descarga</h3>
+
+					<p>
+						Permite descargar un archivo.
+					</p>
+
+					<div class="demo">
+						<a href="assets/docs/guia-vacunacion.pdf" download="">
+							Descargar guía de vacunación
+						</a>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;a href="assets/docs/guia-vacunacion.pdf"
+							download&amp;gt;
+							Descargar guía de vacunación
+							&amp;lt;/a&amp;gt;
+						</code>
+					</pre>
+				</article>
+
+				<article id="contacto">
+					<h3>Correo y teléfono</h3>
+
+					<p>
+						Permiten iniciar una llamada o redactar un correo.
+					</p>
+
+					<div class="demo">
+						<p>
+							<a href="https://davidcarrion16.github.io/2026ii-dsv-portafolio-4gs122-08-carrion-david/">
+								Enviar correo
+							</a>
+						</p>
+
+						<p>
+							<a href="tel:+50766431201">
+								Llamar a la clínica
+							</a>
+						</p>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;a href="https://davidcarrion16.github.io/2026ii-dsv-portafolio-4gs122-08-carrion-david/"&amp;gt;
+							Enviar correo
+							&amp;lt;/a&amp;gt;
+
+							&amp;lt;a href="tel:+50764431201"&amp;gt;
+							Llamar a la clínica
+							&amp;lt;/a&amp;gt;
+						</code>
+					</pre>
+				</article>
+			</section>
+
+			<section id="multimedia">
+				<h2>Imágenes y multimedia</h2>
+
+				<article id="imagen">
+					<h3>Imagen con leyenda</h3>
+
+					<p>
+						Las imágenes permiten mostrar contenido visual.
+						Figure y figcaption agregan una leyenda.
+					</p>
+
+					<div class="demo">
+						<figure>
+							<img src="assets/img/luna.svg"
+								 alt="Ilustración de Luna, una gata gris atigrada, sentada"
+								 width="320"
+								 height="240"
+								 loading="lazy">
+
+								<figcaption>
+									Luna, paciente del mes.
+								</figcaption>
+							</figure>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;figure&amp;gt;
+							&amp;lt;img src="assets/img/luna.svg"
+							alt="Ilustración de Luna, una gata gris atigrada, sentada"
+							width="320" height="240" loading="lazy"&amp;gt;
+
+							&amp;lt;figcaption&amp;gt;
+							Luna, paciente del mes.
+							&amp;lt;/figcaption&amp;gt;
+							&amp;lt;/figure&amp;gt;
+						</code>
+					</pre>
+				</article>
+
+				<article id="audio">
+					<h3>Audio</h3>
+
+					<p>
+						El elemento audio permite reproducir
+						archivos de sonido.
+					</p>
+
+					<div class="demo">
+						<p id="etq-audio">
+							Tono de recordatorio de citas:
+						</p>
+
+						<audio controls="" preload="metadata"
+							   aria-labelledby="etq-audio">
+
+							<source src="assets/media/recordatorio.mp3"
+									type="audio/mpeg">
+
+								Tu navegador no reproduce audio.
+
+								<a href="assets/media/recordatorio.mp3">
+									Descarga el tono
+								</a>.
+							</audio>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;audio controls preload="metadata"&amp;gt;
+							&amp;lt;source src="assets/media/recordatorio.mp3"
+							type="audio/mpeg"&amp;gt;
+
+							Tu navegador no reproduce audio.
+							&amp;lt;/audio&amp;gt;
+						</code>
+					</pre>
+				</article>
+
+				<article id="video">
+					<h3>Video con subtítulos</h3>
+
+					<p>
+						El video permite reproducir contenido audiovisual
+						con diferentes formatos y subtítulos.
+					</p>
+
+					<div class="demo">
+						<video controls=""
+							   width="640"
+							   height="360"
+							   preload="metadata"
+							   poster="assets/media/consejos-poster.jpg">
+
+							<source src="assets/media/consejos.webm"
+									type="video/webm">
+
+								<source src="assets/media/consejos.mp4"
+										type="video/mp4">
+
+									<track kind="subtitles"
+										   src="assets/media/consejos-es.vtt"
+										   srclang="es"
+										   label="Español"
+										   default="">
+
+										Tu navegador no reproduce video.
+
+										<a href="assets/media/consejos.mp4">
+											Descarga el video
+										</a>.
+									</video>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;video controls width="640" height="360"
+							preload="metadata"
+							poster="assets/media/consejos-poster.jpg"&amp;gt;
+
+							&amp;lt;source src="assets/media/consejos.webm"
+							type="video/webm"&amp;gt;
+
+							&amp;lt;source src="assets/media/consejos.mp4"
+							type="video/mp4"&amp;gt;
+
+							&amp;lt;track kind="subtitles"
+							src="assets/media/consejos-es.vtt"
+							srclang="es" label="Español" default&amp;gt;
+
+							&amp;lt;/video&amp;gt;
+						</code>
+					</pre>
+				</article>
+
+				<article id="iframe">
+					<h3>Contenido incrustado con iframe</h3>
+
+					<p>
+						Permite mostrar una página web dentro de otra.
+					</p>
+
+					<div class="demo">
+						<iframe src="paginas/test.html"
+								title="Página de prueba del sitio de ConSentidos"
+								width="600"
+								height="240"
+								loading="lazy">
+						</iframe>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;iframe src="paginas/test.html"
+							title="Página de prueba del sitio de ConSentidos"
+							width="600" height="240"
+							loading="lazy"&amp;gt;
+							&amp;lt;/iframe&amp;gt;
+						</code>
+					</pre>
+
+					<aside>
+						<p>
+							<strong>Seguridad:</strong>
+							utiliza title para describir el contenido
+							del iframe.
+						</p>
+					</aside>
+				</article>
+
+				<article id="mapa">
+					<h3>Mapa incrustado</h3>
+
+					<p>
+						Permite mostrar un mapa de una ubicación.
+					</p>
+
+					<div class="demo">
+						<iframe
+							src="https://www.openstreetmap.org/export/embed.html?bbox=-80.9950%2C8.0900%2C-80.9650%2C8.1100&amp;layer=mapnik"
+							title="Mapa de Santiago de Veraguas, donde está la clínica"
+							width="600"
+							height="340"
+							loading="lazy"
+							referrerpolicy="no-referrer"
+							sandbox="allow-scripts">
+						</iframe>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;iframe
+							src="https://www.openstreetmap.org/export/embed.html?bbox=-80.9950%2C8.0900%2C-80.9650%2C8.1100&amp;amp;layer=mapnik"
+							title="Mapa de Santiago de Veraguas"
+							width="600" height="340"
+							loading="lazy"
+							referrerpolicy="no-referrer"
+							sandbox="allow-scripts"&amp;gt;
+							&amp;lt;/iframe&amp;gt;
+						</code>
+					</pre>
+				</article>
+
+				<article id="pdf">
+					<h3>Documento PDF con object</h3>
+
+					<p>
+						Permite incrustar documentos PDF dentro
+						de una página web.
+					</p>
+
+					<div class="demo">
+						<object data="assets/docs/guia-vacunacion.pdf"
+								type="application/pdf"
+								width="600"
+								height="400">
+
+							<p>
+								Tu navegador no muestra PDF.
+
+								<a href="assets/docs/guia-vacunacion.pdf">
+									Descarga la guía
+								</a>.
+							</p>
+						</object>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;object
+							data="assets/docs/guia-vacunacion.pdf"
+							type="application/pdf"
+							width="600" height="400"&amp;gt;
+
+							&amp;lt;p&amp;gt;
+							Tu navegador no muestra PDF.
+							&amp;lt;a href="assets/docs/guia-vacunacion.pdf"&amp;gt;
+							Descarga la guía
+							&amp;lt;/a&amp;gt;
+							&amp;lt;/p&amp;gt;
+
+							&amp;lt;/object&amp;gt;
+						</code>
+					</pre>
+				</article>
+			</section>
+
+		
+
+			<section id="interactivos">
+				<h2>Elementos interactivos</h2>
+
+				<article id="detalles">
+					<h3>Preguntas frecuentes details</h3>
+
+					<p>
+						Permite mostrar u ocultar información
+						sin utilizar JavaScript.
+					</p>
+
+					<div class="demo">
+						<details>
+							<summary>
+								¿Cada cuánto debo desparasitar a mi perro?
+							</summary>
+
+							<p>
+								Cada tres meses, con la dosis
+								que indique el veterinario.
+							</p>
+						</details>
+
+						<details>
+							<summary>
+								¿Necesito cita para vacunar?
+							</summary>
+
+							<p>
+								Sí. Así preparamos la vacuna
+								y revisamos antes su carné.
+							</p>
+						</details>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;details name="preguntas"&amp;gt;
+							&amp;lt;summary&amp;gt;
+							¿Cada cuánto debo desparasitar a mi perro?
+							&amp;lt;/summary&amp;gt;
+
+							&amp;lt;p&amp;gt;
+							Cada tres meses, con la dosis indicada.
+							&amp;lt;/p&amp;gt;
+							&amp;lt;/details&amp;gt;
+						</code>
+					</pre>
+				</article>
+
+				<article id="medidor">
+					<h3>Medidor meter</h3>
+
+					<p>
+						Representa una medida dentro de un rango conocido.
+					</p>
+
+					<div class="demo">
+						<p>
+							<label for="peso-luna">
+								Peso de Luna
+							</label>
+
+							<meter id="peso-luna"
+								   min="0"
+								   max="8"
+								   low="3"
+								   high="5"
+								   optimum="4"
+								   value="4.2">
+								4,2 kg
+							</meter>
+
+							4,2 kg (rango saludable: 3 a 5 kg)
+						</p>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;meter id="peso-luna"
+							min="0" max="8"
+							low="3" high="5"
+							optimum="4" value="4.2"&amp;gt;
+							4,2 kg
+							&amp;lt;/meter&amp;gt;
+						</code>
+					</pre>
+				</article>
+
+				<article id="progreso">
+					<h3>Barra de progreso progress</h3>
+
+					<p>
+						Representa el avance de una tarea
+						que empieza y termina.
+					</p>
+
+					<div class="demo">
+						<p>
+							<label for="plan-vacunas">
+								Plan de vacunación de Max
+							</label>
+
+							<progress id="plan-vacunas"
+									  value="2"
+									  max="5">
+								2 de 5 dosis
+							</progress>
+
+							<output id="plan-texto"
+									for="plan-vacunas">
+								2 de 5 dosis
+							</output>
+						</p>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;progress id="plan-vacunas"
+							value="2" max="5"&amp;gt;
+							2 de 5 dosis
+							&amp;lt;/progress&amp;gt;
+
+							&amp;lt;output for="plan-vacunas"&amp;gt;
+							2 de 5 dosis
+							&amp;lt;/output&amp;gt;
+						</code>
+					</pre>
+				</article>
+
+				<article id="botones">
+					<h3>Botones interactivos</h3>
+
+					<p>
+						Los botones permiten ejecutar acciones
+						en la página.
+					</p>
+
+					<div class="demo">
+						<button type="button" id="btn-dosis">
+							Registrar una dosis
+						</button>
+
+						<button type="button" id="btn-reiniciar" hidden="">
+							Reiniciar el plan
+						</button>
+					</div>
+
+					<pre>
+						<code>
+							&amp;lt;button type="button"
+							id="btn-dosis"&amp;gt;
+							Registrar una dosis
+							&amp;lt;/button&amp;gt;
+
+							&amp;lt;button type="button"
+							id="btn-reiniciar" hidden&amp;gt;
+							Reiniciar el plan
+							&amp;lt;/button&amp;gt;
+						</code>
+					</pre>
+
+					<aside>
+						<p>
+							Los botones funcionan gracias al archivo
+							<code>assets/js/componentes.js</code>
+							incluido en el paquete base.
+						</p>
+					</aside>
+				</article>
+			</section>
+
+		</main>
+
+		<footer>
+			<h2>Contáctanos</h2>
+
+			<address>
+				Clínica Veterinaria ConSentidos<br>
+					Avenida Central, Santiago de Veraguas<br>
+            Panamá
+        </address>
+
+			<p>
+				Teléfono:
+				<a href="tel:+50764431201">+507 6443-1201</a>
+			</p>
+
+			<p>
+				Correo:
+				<a href="https://davidcarrion16.github.io/2026ii-dsv-portafolio-4gs122-08-carrion-david/">
+					https://davidcarrion16.github.io/2026ii-dsv-portafolio-4gs122-08-carrion-david/
+				</a>
+			</p>
+
+			<p>
+				<a href="#contenido">Volver arriba</a>
+			</p>
+
+			<p>
+				&copy; 2026 Clínica Veterinaria ConSentidos.
+				Todos los derechos reservados.
+			</p>
+		</footer>
+
+	</body>
+</html>
