@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\assets\\css\\maquetacion.css||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assets\\css\\maquetacion.css||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\Servicios.html||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Servicios.html||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\Tarifas.html||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Tarifas.html||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\revision.html||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:revision.html||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\Citas.html||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Citas.html||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\Guia-de-Componentes.html||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Guia-de-Componentes.html||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\index.html||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:index.html||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\Paginas\\test.html||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Paginas\\test.html||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "test.html",
+              "DocumentMoniker": "C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\Paginas\\test.html",
+              "RelativeDocumentMoniker": "Paginas\\test.html",
+              "ToolTip": "C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\Paginas\\test.html",
+              "RelativeToolTip": "Paginas\\test.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-16T07:00:35.537Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Citas.html",
+              "DocumentMoniker": "C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\Citas.html",
+              "RelativeDocumentMoniker": "Citas.html",
+              "ToolTip": "C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\Citas.html",
+              "RelativeToolTip": "Citas.html",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAADQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-16T20:04:10.752Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Guia-de-Componentes.html",
+              "DocumentMoniker": "C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\Guia-de-Componentes.html",
+              "RelativeDocumentMoniker": "Guia-de-Componentes.html",
+              "ToolTip": "C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\Guia-de-Componentes.html",
+              "RelativeToolTip": "Guia-de-Componentes.html",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAC4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-16T20:04:02.225Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\index.html",
+              "RelativeDocumentMoniker": "index.html",
+              "ToolTip": "C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\index.html",
+              "RelativeToolTip": "index.html",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-16T20:03:31.153Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "maquetacion.css",
+              "DocumentMoniker": "C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\assets\\css\\maquetacion.css",
+              "RelativeDocumentMoniker": "assets\\css\\maquetacion.css",
+              "ToolTip": "C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\assets\\css\\maquetacion.css",
+              "RelativeToolTip": "assets\\css\\maquetacion.css",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAHYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-16T07:20:13.637Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "revision.html",
+              "DocumentMoniker": "C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\revision.html",
+              "RelativeDocumentMoniker": "revision.html",
+              "ToolTip": "C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\revision.html",
+              "RelativeToolTip": "revision.html",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAADYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-16T07:00:01.233Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Servicios.html",
+              "DocumentMoniker": "C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\Servicios.html",
+              "RelativeDocumentMoniker": "Servicios.html",
+              "ToolTip": "C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\Servicios.html",
+              "RelativeToolTip": "Servicios.html",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAIwMIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-16T06:59:50.656Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Tarifas.html",
+              "DocumentMoniker": "C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\Tarifas.html",
+              "RelativeDocumentMoniker": "Tarifas.html",
+              "ToolTip": "C:\\Users\\DELL\\2026ii-dsv-portafolio-4gs122-08-carrion-david\\docs\\modulos\\m03-css\\p02-maquetacion\\Tarifas.html",
+              "RelativeToolTip": "Tarifas.html",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-16T06:59:19.493Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

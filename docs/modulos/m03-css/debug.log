@@ -1,0 +1,7 @@
+[1216/195101.470:ERROR:viz_main_impl.cc(162)] Exiting GPU process due to errors during initialization
+[1216/195101.767:ERROR:viz_main_impl.cc(162)] Exiting GPU process due to errors during initialization
+[1216/195101.985:ERROR:gpu_init.cc(441)] Passthrough is not supported, GL is disabled
+[1216/202941.825:INFO:CONSOLE(307)] "Refused to execute inline script because it violates the following Content Security Policy directive: "script-src 'self'". Either the 'unsafe-inline' keyword, a hash ('sha256-E9dZp1X0TNaA21jMKclUKL4XXO7epcZYVzV7Nv2X8Yo='), or a nonce ('nonce-...') is required to enable inline execution.
+", source: file:///C:/Users/DELL/2026ii-dsv-portafolio-4gs122-08-carrion-david/docs/modulos/m03-css/p03-adaptable/Servicios.html (307)
+[1216/202950.215:INFO:CONSOLE(307)] "Refused to execute inline script because it violates the following Content Security Policy directive: "script-src 'self'". Either the 'unsafe-inline' keyword, a hash ('sha256-E9dZp1X0TNaA21jMKclUKL4XXO7epcZYVzV7Nv2X8Yo='), or a nonce ('nonce-...') is required to enable inline execution.
+", source: file:///C:/Users/DELL/2026ii-dsv-portafolio-4gs122-08-carrion-david/docs/modulos/m03-css/p03-adaptable/Servicios.html (307)
