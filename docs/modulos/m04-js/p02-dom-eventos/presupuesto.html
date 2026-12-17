@@ -40,7 +40,6 @@
   <!-- JavaScript (Módulo IV, Práctica 2): archivos externos con defer.
        Se ejecutan en este orden cuando el HTML ya se leyó completo:
        primero los datos y después el programa que los usa. -->
-  <script src="assets/js/servicios.js" defer></script>
   <script src="assets/js/presupuesto.js" defer></script>
 </head>
 
@@ -108,7 +107,20 @@
         </p>
       </div>
 
-      <!-- Contenedor desplazable en pantallas pequeñas (patrón de tarifas.html) -->
+		<!-- Estado de la carga -->
+		<div id="estado-carga" class="estado-carga"
+			 role="status" aria-live="polite">
+
+			<p id="mensaje-carga">Cargando servicios…</p>
+
+			<button id="btn-reintentar" type="button" hidden="">
+				Reintentar
+			</button>
+
+		</div>
+
+
+		<!-- Contenedor desplazable en pantallas pequeñas (patrón de tarifas.html) -->
       <div tabindex="0" role="region" aria-labelledby="cap-servicios">
         <table class="tabla-servicios">
           <caption id="cap-servicios">Servicios que coinciden con los filtros</caption>
@@ -170,15 +182,16 @@
 
   </main>
 
-  <aside>
-    <h2>Cómo funciona</h2>
-    <p>
-      La tabla y el plan no están escritos en el HTML: los construye
-      <code>assets/js/presupuesto.js</code> a partir de los datos de
-      <code>assets/js/servicios.js</code>. Abre la consola (F12) para ver los
-      datos de cada solicitud enviada.
-    </p>
-  </aside>
+	<aside>
+		<h2>Cómo funciona</h2>
+		<p>
+			La tabla y el plan se construyen mediante JavaScript.
+			Los servicios se cargan desde el archivo
+			<code>data/servicios.json</code> utilizando la función
+			<code>fetch()</code>. Abre la consola (F12) para ver
+			los datos de cada solicitud enviada.
+		</p>
+	</aside>
 
   <footer>
     <address>
